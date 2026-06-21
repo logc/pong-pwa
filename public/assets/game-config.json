@@ -1,0 +1,6 @@
+{
+  "name": "Pong PWA",
+  "initialBallSpeed": 260,
+  "mode": "two-player",
+  "winningScore": 7
+}

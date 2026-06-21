@@ -1,0 +1,19 @@
+{
+  "name": "Pong PWA",
+  "short_name": "Pong",
+  "description": "A small offline Pong clone written in Scala.js.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#101820",
+  "theme_color": "#101820",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

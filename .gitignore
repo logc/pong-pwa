@@ -1,0 +1,10 @@
+.direnv/
+.bsp/
+.metals/
+.scala-build/
+target/
+project/target/
+dist/
+/.envrc
+*.log
+.DS_Store
